@@ -286,6 +286,9 @@ th, td, caption, p, table {
   }
 }
 
+a:has(img) {
+  text-decoration: none;
+}
 
 @keyframes swing {
   0% { transform: rotate(0deg); }
